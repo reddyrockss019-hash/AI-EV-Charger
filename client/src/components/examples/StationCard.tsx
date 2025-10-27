@@ -11,6 +11,8 @@ export default function StationCardExample() {
     image: stationImg,
     amenities: ["restroom", "restaurant", "water"],
     price: "₹12.50",
+    queueLength: 2,
+    queueWaitTime: 15,
   };
 
   return <StationCard station={mockStation} onClick={() => console.log('Station clicked')} />;

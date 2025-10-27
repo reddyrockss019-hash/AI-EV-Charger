@@ -11,6 +11,8 @@ export interface Station {
   image: string;
   amenities: string[];
   price: string;
+  queueWaitTime?: number;
+  queueLength?: number;
 }
 
 interface StationCardProps {
@@ -44,6 +46,15 @@ export default function StationCard({ station, onClick }: StationCardProps) {
             <span className="material-icons text-base">location_on</span>
             <span>{station.distance}</span>
           </div>
+          
+          {station.queueLength !== undefined && station.queueLength > 0 && (
+            <div className="flex items-center gap-2 text-sm">
+              <span className="material-icons text-base text-chart-4">schedule</span>
+              <span className="text-muted-foreground">
+                {station.queueLength} in queue • ~{station.queueWaitTime} min wait
+              </span>
+            </div>
+          )}
           
           <div className="flex flex-wrap gap-1">
             {station.connectorTypes.map((type) => (

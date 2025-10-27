@@ -20,6 +20,8 @@ const mockStations: Station[] = [
     image: station1,
     amenities: ["restroom", "restaurant", "water"],
     price: "₹12.50",
+    queueLength: 0,
+    queueWaitTime: 0,
   },
   {
     id: "2",
@@ -30,6 +32,8 @@ const mockStations: Station[] = [
     image: station2,
     amenities: ["restroom", "food", "mechanic"],
     price: "₹14.00",
+    queueLength: 3,
+    queueWaitTime: 25,
   },
   {
     id: "3",
@@ -40,6 +44,8 @@ const mockStations: Station[] = [
     image: station3,
     amenities: ["cafe", "water"],
     price: "₹11.50",
+    queueLength: 1,
+    queueWaitTime: 12,
   },
 ];
 
