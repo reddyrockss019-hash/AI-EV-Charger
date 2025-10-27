@@ -129,8 +129,8 @@
   --opaque-button-border-intensity: 9;  /* In terms of percentages */
 
   /* Backgrounds applied on top of other backgrounds when hovered/active */
-  --elevate-1: rgba(255,255,255, .04);
-  --elevate-2: rgba(255,255,255, .09);
+  --elevate-1: rgba(244, 242, 242, 0.96);
+  --elevate-2: rgba(248, 244, 244, 0.413);
 
   --background: 215 6% 12%;
 
