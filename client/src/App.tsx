@@ -12,6 +12,12 @@ import WalletPage from "@/pages/wallet";
 import ProfilePage from "@/pages/profile";
 import OnboardingPage from "@/pages/onboarding";
 import AuthPage from "@/pages/auth";
+import UniversalWalletPage from "@/pages/universal-wallet";
+import DemandInsightsPage from "@/pages/demand-insights";
+import DynamicPricingPage from "@/pages/dynamic-pricing";
+import VehicleHealthPage from "@/pages/vehicle-health";
+import DrivingOptimizationPage from "@/pages/driving-optimization";
+import MaintenanceForecastPage from "@/pages/maintenance-forecast";
 import NotFound from "@/pages/not-found";
 
 function Router() {
@@ -24,6 +30,12 @@ function Router() {
       <Route path="/stations/:id" component={StationDetailPage} />
       <Route path="/trip" component={TripPage} />
       <Route path="/wallet" component={WalletPage} />
+      <Route path="/universal-wallet" component={UniversalWalletPage} />
+      <Route path="/demand-insights" component={DemandInsightsPage} />
+      <Route path="/dynamic-pricing" component={DynamicPricingPage} />
+      <Route path="/vehicle-health" component={VehicleHealthPage} />
+      <Route path="/driving-optimization" component={DrivingOptimizationPage} />
+      <Route path="/maintenance-forecast" component={MaintenanceForecastPage} />
       <Route path="/profile" component={ProfilePage} />
       <Route component={NotFound} />
     </Switch>
